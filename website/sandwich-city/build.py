@@ -39,6 +39,11 @@ def photo(n):
         if os.path.exists(f'{BASE}photos/{slug}.{ext}'):
             return f'<img class="thumb" src="photos/{slug}.{ext}" alt="{e(n)} sandwich" loading="lazy">'
     return ''
+def slot(name,alt,cls='slot'):
+    for ext in ('jpg','jpeg','png','webp'):
+        if os.path.exists(f'{BASE}photos/{name}.{ext}'):
+            return f'<img class="{cls}" src="photos/{name}.{ext}" alt="{alt}" loading="lazy">'
+    return ''
 def items(l):
     return "\n".join(f'<li>{photo(n)}<div class="row"><span class="name">{e(n)}</span><span class="dots"></span><span class="price">{p}</span></div>'+(f'<p>{e(d)}</p>' if d else '')+'</li>' for n,p,d in l)
 HERO=' style="background-image:linear-gradient(rgba(60,10,10,.7),rgba(60,10,10,.7)),url(photos/hero.jpg);background-size:cover;background-position:center"' if os.path.exists(BASE+'photos/hero.jpg') else ''
@@ -86,11 +91,13 @@ html=f'''<!doctype html>
 <section id="about" class="section">
   <h2>About Sandwich City</h2>
   <p>Sandwich City / Olympic Imported Foods is an &ldquo;Old School Deli with a Twist&rdquo; &mdash; two businesses under one roof. We use premium meats and cheeses on fresh-baked French baguette bread, baked every morning, with fresh toppings cut daily.</p>
+  {slot('about','The Sandwich City team behind the counter')}
   <p>Choose from gourmet sandwiches and hot paninis, fresh-made soups (homemade lemon rice and chili daily, plus two more), fresh salads, sides, and homemade cookies, brownies, baklava and cheesecakes. We don&rsquo;t do much advertising, because our food does that for us.</p>
 </section>
 
 <section class="section deal">
   <div class="deal-box">
+    {slot('combo','A sandwich with chips and a pop')}
     <h2>Combo special</h2>
     <p>Add chips &amp; a pop to any sandwich for only <strong>$1 more</strong>.</p>
     <div class="two">
@@ -132,12 +139,14 @@ html=f'''<!doctype html>
 
 <section id="catering" class="section section-alt">
   <h2>Catering</h2>
+  {slot('catering','Sandwich party platter')}
   <p>Party platters, bagged lunches and office lunches. We offer dine-in, carry-out, and delivery to local businesses from 11&ndash;2 ($15 minimum).</p>
   <div class="actions"><a class="btn" href="tel:+12196611700">Call to order catering</a></div>
 </section>
 
 <section id="visit" class="section">
   <h2>Visit us</h2>
+  {slot('storefront','Sandwich City storefront on E. Summit Plaza')}
   <div class="two">
     <div>
       <p><strong>1441 E. Summit Plaza</strong><br>Crown Point, Indiana</p>

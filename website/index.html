@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Business Name | Your Service in Your City</title>
+  <meta name="description" content="Your Business Name offers [your main service] in [Your City]. Call or visit today.">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Helps Google show hours, phone and address. Edit the values. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Your Business Name",
+    "telephone": "+1-555-555-0100",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Main Street",
+      "addressLocality": "Your City",
+      "addressRegion": "ST",
+      "postalCode": "00000"
+    },
+    "openingHours": ["Mo-Fr 09:00-18:00", "Sa 10:00-16:00"]
+  }
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="#top">Your Business Name</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#visit">Hours &amp; Location</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-small" href="tel:+15555550100">Call (555) 555-0100</a>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">Serving Your City since 20XX</p>
+        <h1>A short line about what you do best</h1>
+        <p class="lead">One or two sentences that tell a new customer why to choose you: quality, friendly service, fair prices.</p>
+        <div class="hero-actions">
+          <a class="btn" href="tel:+15555550100">Call us now</a>
+          <a class="btn btn-outline" href="#visit">Get directions</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h2>What we offer</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Service One</h3>
+          <p>A short description of this service and who it's for.</p>
+          <p class="price">From $00</p>
+        </article>
+        <article class="card">
+          <h3>Service Two</h3>
+          <p>A short description of this service and who it's for.</p>
+          <p class="price">From $00</p>
+        </article>
+        <article class="card">
+          <h3>Service Three</h3>
+          <p>A short description of this service and who it's for.</p>
+          <p class="price">From $00</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="two-col">
+        <div>
+          <h2>About us</h2>
+          <p>Tell your story in a few sentences: who owns the business, how long it's been open, and what makes it different. Customers like seeing a real, local face behind a business.</p>
+          <ul class="checks">
+            <li>Locally owned and operated</li>
+            <li>Friendly, honest service</li>
+            <li>Fair, upfront prices</li>
+          </ul>
+        </div>
+        <div class="photo-placeholder" role="img" aria-label="Photo of the business">
+          Replace with a real photo of the business
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="section">
+      <h2>Hours &amp; location</h2>
+      <div class="two-col">
+        <div>
+          <h3>Hours</h3>
+          <table class="hours">
+            <tr><td>Monday – Friday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr><td>Saturday</td><td>10:00 AM – 4:00 PM</td></tr>
+            <tr><td>Sunday</td><td>Closed</td></tr>
+          </table>
+          <h3>Address</h3>
+          <p>123 Main Street<br>Your City, ST 00000</p>
+          <p><a href="https://www.google.com/maps/search/?api=1&query=123+Main+Street+Your+City" target="_blank" rel="noopener">Open in Google Maps</a></p>
+        </div>
+        <iframe class="map" title="Map showing our location" loading="lazy"
+          src="https://www.google.com/maps?q=123+Main+Street+Your+City&output=embed"></iframe>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <h2>Get in touch</h2>
+      <p>The fastest way to reach us is a phone call.</p>
+      <div class="hero-actions">
+        <a class="btn" href="tel:+15555550100">Call (555) 555-0100</a>
+        <a class="btn btn-outline" href="mailto:hello@example.com">Email us</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Your Business Name. All rights reserved.</p>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
